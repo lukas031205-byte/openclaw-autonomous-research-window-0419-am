@@ -1,0 +1,22 @@
+{
+  "r": -0.431012,
+  "p_value": 7.585435860232341e-06,
+  "ci_95": [
+    -0.57379,
+    -0.244325
+  ],
+  "n_pairs": 100,
+  "synthetic_r": 0.57,
+  "delta_vs_synthetic": -1.001012,
+  "interpretation": "CONTRADICTS: Natural r=-0.4310 is negative, opposite to synthetic r\u22480.57. The confound does NOT generalize.",
+  "bootstrap_n": 1000,
+  "dino_l2_mean": 1.392012,
+  "dino_l2_std": 0.058662,
+  "clip_cs_mean": 0.524448,
+  "clip_cs_std": 0.076088,
+  "model_dino": "vit_small_patch14_dinov2 (timm)",
+  "model_clip": "ViT-B/32 (open_clip)",
+  "dataset": "COCO val2017 (100 sampled images, 100 random pairs)",
+  "seed": 42,
+  "status": "success"
+}
